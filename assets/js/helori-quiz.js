@@ -202,7 +202,7 @@ function lineMessageUrl(text){
 function resultText(intent){
   if(!currentProfile) return '';
   if(intent==='discount') return '領取優惠';
-  return `我的 Helori 是：${currentProfile.type}`;
+  return names[currentKey];
 }
 
 function isMobileLine(){
